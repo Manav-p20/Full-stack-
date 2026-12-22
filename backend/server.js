@@ -23,7 +23,6 @@ const app = express();
 app.disable("x-powered-by");
 app.use(helmet());
 
-const cors = require('cors');
 
 app.use(cors({
   origin: [
