@@ -30,7 +30,8 @@ app.use(cors({
     "http://localhost:3000",
     "http://localhost:5000",
     "https://full-stack-admin-panel-nine.vercel.app",
-    "https://full-stack-admin-panel-3q42na7d9-manav-patil.vercel.app"
+    "https://full-stack-admin-panel-3q42na7d9-manav-patil.vercel.app",
+    "https://full-stack-admin-panel-l4sqto743-manav-patil.vercel.app"
   ],
   methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
   allowedHeaders: ["Content-Type", "Authorization"]
